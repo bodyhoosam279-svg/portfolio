@@ -1,0 +1,113 @@
+/* style.css */
+
+/* الإعدادات العامة */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     line-height: 1.6;
+      background-color: #f4f4f9; 
+      color: #333;
+       padding-bottom: 50px;
+     }
+
+/* الهيكل */
+header {
+     background: #2c3e50;
+     color: #fff;
+      padding: 20px;
+       text-align: center;
+     }
+nav {
+     background: #34495e;
+      display: flex;
+       justify-content: center;
+        padding: 10px; 
+    }
+nav a {
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: all 0.3s ease; /* إضافة نعومة في الانتقال */
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+     background: #1abc9c; 
+     border-radius: 4px;
+     }
+main {
+     padding: 20px;
+      max-width: 900px;
+       margin: 20px auto;
+        background: #fff;
+         border-radius: 8px;
+          box-shadow: 0 0 10px rgba(0,0,0,0.1);
+         }
+footer {
+     text-align: center;
+      padding: 15px; 
+      background: #2c3e50; 
+      color: #fff;
+       position: fixed;
+        bottom: 0;
+         width: 100%;
+         }
+
+/* تنسيق الجدول */
+table {
+     width: 100%;
+      border-collapse: collapse;
+       margin-top: 20px;
+     }
+th, td {
+     border: 1px solid #ddd;
+      padding: 12px;
+       text-align: left;
+     }
+th { 
+    background-color: #34495e;
+     color: white;
+     }
+tr:nth-child(even) {
+     background-color: #f9f9f9;
+     }
+tr:hover {
+     background-color: #f1f1f1;   /*تاثير الماوس*/
+    }
+
+/* تنسيق النموذج (Form) */
+form {
+     display: flex;
+      flex-direction: column;
+       gap: 15px;    /*المسافه بين السطور */
+        max-width: 500px;
+     }
+label {
+     font-weight: bold;
+     }
+input, textarea {
+     padding: 10px;
+      border: 1px solid #ccc;
+       border-radius: 4px;
+        width: 100%;
+     }
+button { 
+    background: #1abc9c;
+     color: white;
+      border: none;
+       padding: 12px;
+        cursor: pointer;   /* بيغير شكل الماوس  */
+         border-radius: 4px;  
+          font-size: 16px;
+           transition: background 0.3s;  
+         }
+button:hover { background: #16a085; }  
+
+/* التجاوب (Responsive) */
+@media (max-width: 600px) {
+    nav { flex-direction: column; text-align: center; }
+    main { margin: 10px; padding: 15px; }
+    table { font-size: 14px; }
+}
+
+
